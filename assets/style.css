@@ -837,3 +837,12 @@ h1,h2,h3,h4,.eyebrow,.card h3,.info-card h3,figcaption,.gallery-credit,.update-n
 .lang-toggle .caret{font-size:.6rem;opacity:.8}
 .lang-option{gap:12px}
 @media(max-width:980px){.lang-toggle{padding:7px 10px;gap:6px}.lang-toggle .lang-label{display:inline;font-size:.78rem}.lang-dropdown{min-width:170px}}
+
+/* ===== Mục "Xe đạp đến trường" (trang Bayon) ===== */
+.gallery--bikes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gallery--bikes figure:first-child{grid-column:1/-1}
+.gallery--bikes figure:first-child img{aspect-ratio:16/9;object-position:center 60%}
+.gallery--bikes figure:not(:first-child) img{aspect-ratio:4/5;object-position:center top}
+.video-grid--2{grid-template-columns:repeat(2,minmax(0,300px));justify-content:center}
+.video-grid--2 video{aspect-ratio:9/16;object-fit:contain}
+@media (max-width:640px){.gallery--bikes{grid-template-columns:1fr}.gallery--bikes figure:not(:first-child) img{aspect-ratio:4/5}.video-grid--2{grid-template-columns:minmax(0,320px)}}
