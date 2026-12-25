@@ -148,3 +148,22 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){fix(document)}); else fix(document);
 })();
+
+// Dòng sự kiện mới nhất (trang chủ): đọc assets/updates.json, hiển thị tối đa 6 tin, mới nhất trước.
+(function(){
+  var box=document.getElementById('latest-updates'); if(!box) return;
+  var lang=(document.documentElement.lang||'en').slice(0,2), base=box.dataset.base||'', more=box.dataset.more||'Read more →';
+  var grid=box.querySelector('.updates-grid');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function fmt(d){var m=/^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(d||''); if(!m) return '';
+    var dt=new Date(+m[1],+m[2]-1,+(m[3]||1)), loc={en:'en-GB',fr:'fr-FR',vi:'vi-VN',th:'th-TH'}[lang]||'en-GB';
+    try{return new Intl.DateTimeFormat(loc,m[3]?{day:'numeric',month:'long',year:'numeric'}:{month:'long',year:'numeric'}).format(dt)}catch(e){return d}}
+  fetch(box.dataset.src,{cache:'no-cache'}).then(function(r){return r.ok?r.json():Promise.reject()}).then(function(j){
+    var list=(j.items||[]).slice(0,6); if(!list.length) return;
+    grid.innerHTML=list.map(function(it){
+      var t=(it.title&&(it.title[lang]||it.title.en))||'', p=(it.text&&(it.text[lang]||it.text.en))||'', g=(it.tag&&(it.tag[lang]||it.tag.en))||'', href=esc(it.link||'#');
+      var media=it.img?'<a class="update-media" href="'+href+'"><img src="'+esc(base+it.img)+'" alt="" loading="lazy"></a>':'';
+      return '<article class="update-card">'+media+'<div class="update-body"><div class="update-meta">'+(g?'<span class="tag">'+esc(g)+'</span>':'')+'<span>'+esc(fmt(it.date))+'</span></div><h3><a href="'+href+'">'+esc(t)+'</a></h3><p>'+esc(p)+'</p><a href="'+href+'" class="card-link">'+esc(more)+'</a></div></article>';
+    }).join('');
+  }).catch(function(){});
+})();

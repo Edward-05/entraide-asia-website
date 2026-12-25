@@ -1,0 +1,74 @@
+{
+ "_how_to_add": "Add a new object at the TOP of this list (newest first). Fields: date (YYYY-MM or YYYY-MM-DD), img (optional, path from site root), link (page path from site root), tag/title/text in en, fr, vi, th. Shows up to 6.",
+ "items": [
+  {
+   "date": "2026-12-10",
+   "img": "assets/img/bikes-group.jpg",
+   "link": "causes/story-bicycles-cambodia.html",
+   "tag": {
+    "en": "School Support",
+    "fr": "Soutien scolaire",
+    "vi": "Hỗ trợ trường học",
+    "th": "การสนับสนุนโรงเรียน"
+   },
+   "title": {
+    "en": "Bicycles for school: new support for children in Cambodia",
+    "fr": "Des vélos pour l’école : un nouveau soutien aux enfants du Cambodge",
+    "vi": "Xe đạp đến trường: hỗ trợ mới cho trẻ em Campuchia",
+    "th": "จักรยานเพื่อไปโรงเรียน: การสนับสนุนใหม่สำหรับเด็ก ๆ ในกัมพูชา"
+   },
+   "text": {
+    "en": "A new round of bicycles, funded through the support of founder Christophe Goisset, is helping students reach class every day.",
+    "fr": "Une nouvelle série de vélos, financée grâce au soutien du fondateur Christophe Goisset, aide des élèves à se rendre en classe chaque jour.",
+    "vi": "Một đợt xe đạp mới, được tài trợ nhờ sự hỗ trợ của người sáng lập Christophe Goisset, đang giúp các em học sinh đến lớp mỗi ngày.",
+    "th": "จักรยานชุดใหม่ที่ได้รับการสนับสนุนจากคริสตอฟ กัวส์เซต์ ผู้ก่อตั้ง กำลังช่วยให้นักเรียนมาเรียนได้ทุกวัน"
+   }
+  },
+  {
+   "date": "2026-11",
+   "img": "",
+   "link": "partners.html",
+   "tag": {
+    "en": "Partners",
+    "fr": "Partenaires",
+    "vi": "Đối tác",
+    "th": "พันธมิตร"
+   },
+   "title": {
+    "en": "Meet our supporting partners and collaborators",
+    "fr": "Découvrez nos partenaires et collaborateurs",
+    "vi": "Gặp gỡ các đối tác hỗ trợ và cộng tác viên của chúng tôi",
+    "th": "พบกับพันธมิตรและผู้ร่วมงานของเรา"
+   },
+   "text": {
+    "en": "Our new Partners page introduces the independent organisations that support and collaborate with Entraide Asia.",
+    "fr": "Notre nouvelle page Partenaires présente les organisations indépendantes qui soutiennent Entraide Asia et collaborent avec elle.",
+    "vi": "Trang Đối tác mới giới thiệu các tổ chức độc lập đang hỗ trợ và cộng tác cùng Entraide Asia.",
+    "th": "หน้าพันธมิตรใหม่ของเราแนะนำองค์กรอิสระที่สนับสนุนและร่วมงานกับ Entraide Asia"
+   }
+  },
+  {
+   "date": "2026-10",
+   "img": "assets/img/bayon-montessori-classroom.jpg",
+   "link": "causes/story-small-schools.html",
+   "tag": {
+    "en": "School Support",
+    "fr": "Soutien scolaire",
+    "vi": "Hỗ trợ trường học",
+    "th": "การสนับสนุนโรงเรียน"
+   },
+   "title": {
+    "en": "Two Montessori classes bring early education to Angkor's children",
+    "fr": "Deux classes Montessori offrent une éducation précoce aux enfants d'Angkor",
+    "vi": "Hai lớp Montessori mang giáo dục sớm đến trẻ em vùng Angkor",
+    "th": "ห้องเรียนมอนเตสซอรีสองห้องนำการศึกษาปฐมวัยสู่เด็ก ๆ แห่งอังกอร์"
+   },
+   "text": {
+    "en": "58 children aged three to five now start school in a bright, calm bilingual classroom — free of charge.",
+    "fr": "58 enfants de trois à cinq ans commencent l'école dans une classe bilingue lumineuse et calme — gratuitement.",
+    "vi": "58 trẻ từ ba đến năm tuổi nay bắt đầu đi học trong lớp song ngữ sáng sủa, yên tĩnh — hoàn toàn miễn phí.",
+    "th": "เด็กอายุสามถึงห้าขวบ 58 คนได้เริ่มเรียนในห้องเรียนสองภาษาที่สว่างและสงบ โดยไม่เสียค่าใช้จ่าย"
+   }
+  }
+ ]
+}
