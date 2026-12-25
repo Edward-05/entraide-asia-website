@@ -167,3 +167,22 @@ document.addEventListener('DOMContentLoaded', () => {
     }).join('');
   }).catch(function(){});
 })();
+
+// Trang trí Giáng sinh cho khung #season: tuyết rơi + quả châu + lá holly (chỉ trang trí, không chứa nội dung).
+(function(){
+  var s=document.getElementById('season'); if(!s) return;
+  var snow=document.createElement('div'); snow.className='season-snow'; snow.setAttribute('aria-hidden','true');
+  var n=window.innerWidth<700?16:30, h='';
+  for(var i=0;i<n;i++){
+    var sz=(2+Math.random()*4).toFixed(1), l=(Math.random()*100).toFixed(1), d=(7+Math.random()*7).toFixed(1), dl=(-Math.random()*12).toFixed(1), dx=((Math.random()*30)-15).toFixed(0);
+    h+='<i style="left:'+l+'%;width:'+sz+'px;height:'+sz+'px;animation-duration:'+d+'s;animation-delay:'+dl+'s;--dx:'+dx+'px;opacity:'+(0.5+Math.random()*0.45).toFixed(2)+'"></i>';
+  }
+  snow.innerHTML=h; s.insertBefore(snow,s.firstChild);
+  function bauble(cls,left,c1,c2,len){
+    return '<svg class="season-deco bauble '+cls+'" style="left:'+left+'" width="44" height="'+(len+46)+'" viewBox="0 0 44 '+(len+46)+'" aria-hidden="true"><line x1="22" y1="0" x2="22" y2="'+len+'" stroke="#C9B15A" stroke-width="1.5"/><rect x="17" y="'+len+'" width="10" height="7" rx="2" fill="#C9A227"/><circle cx="22" cy="'+(len+24)+'" r="17" fill="'+c1+'"/><path d="M8 '+(len+22)+' Q22 '+(len+34)+' 36 '+(len+22)+'" fill="none" stroke="'+c2+'" stroke-width="3" opacity=".8"/><ellipse cx="15" cy="'+(len+16)+'" rx="4" ry="6" fill="#fff" opacity=".35" transform="rotate(-25 15 '+(len+16)+')"/></svg>';
+  }
+  var holly='<svg class="season-deco holly HOLLYCLS" viewBox="0 0 150 90" aria-hidden="true"><g fill="#2E8B57"><path d="M20 80 C25 50 55 40 80 55 C60 55 40 62 20 80Z"/><path d="M40 88 C55 62 90 58 112 72 C90 70 65 74 40 88Z"/><path d="M10 62 C15 36 40 28 62 40 C44 42 26 48 10 62Z"/></g><g fill="#1F6B42" opacity=".7"><path d="M20 80 C45 62 62 58 80 55 C60 62 40 70 20 80Z"/></g><g fill="#E5484D"><circle cx="62" cy="62" r="6"/><circle cx="74" cy="70" r="6"/><circle cx="56" cy="74" r="6"/></g><g fill="#fff" opacity=".5"><circle cx="60" cy="60" r="1.8"/><circle cx="72" cy="68" r="1.8"/><circle cx="54" cy="72" r="1.8"/></g></svg>';
+  var deco=bauble('b1','5%','#E5484D','#F7C6C8',34)+bauble('b2','90%','#F2C14E','#FFF3C9',54)+bauble('b3','94.5%','#3DB36B','#BFE9D0',26)+holly.replace('HOLLYCLS','l')+holly.replace('HOLLYCLS','r');
+  var wrap=document.createElement('div'); wrap.innerHTML=deco;
+  while(wrap.firstChild) s.appendChild(wrap.firstChild);
+})();
